@@ -1,0 +1,6 @@
+Build a fresh entry for the free make.fun bounty "Futoshiki Blitz:
+Fastest Inequality Grid Solver" — a Python 3.13 standard-library
+program that reads a batch of Futoshiki puzzles from /input/<id>.in and
+writes the solved grids to /output/<id>.out, as fast as possible.
+Verify the kit is free and open first, test with grade-local, commit
+locally, and report. No upload or submit in this session.
